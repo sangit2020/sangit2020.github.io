@@ -1,0 +1,93 @@
+:root { font-family: Arial, Helvetica, sans-serif; }
+
+/* page background and spacing */ 
+body {
+  margin: 0;
+  padding: 24px;
+  background: #bfe3ee;
+}
+
+/* main card container */ 
+
+.card {
+  max-width: 640px;
+  margin: 0 auto;
+  background: white;
+  border: 6px solid #d8a400;
+  border-radius: 36px;
+  padding: 24px;
+}
+
+.title, .subtitle {
+  text-align: center;
+  margin: 8px 0 16px;
+}
+
+/* layout for saerch input and button */ 
+.search .row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.label { display: block; text-align: center; font-weight: 700; margin-bottom: 8px; }
+
+
+#query { width: 260px; padding: 8px; font-size: 16px; }
+button { padding: 8px 14px; font-size: 16px; cursor: pointer; }
+
+.status { text-align: center; min-height: 1.2em; }
+
+/* dsiaply area layou */ 
+.display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+/* images */ 
+.sprite {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.audio { width: 85%; }
+
+/* moves dropdown grid */ 
+.moves {
+  width: 85%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.moves select { padding: 6px; }
+
+.teamTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.teamTable td {
+  border: 2px solid #333;
+  padding: 10px;
+  vertical-align: top;
+}
+
+.teamSprite {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.teamActions {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
